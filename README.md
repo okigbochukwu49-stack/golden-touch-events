@@ -1,13 +1,25 @@
-# Golden Touch Events
+# ✨ Golden Touch Events - Event Planning Website
 
-A beautiful website for an events planning business. Showcases services, past events, gallery and booking for weddings, birthdays, corporate events and parties.
+A beautiful, elegant website for an event planning business to showcase weddings, birthdays, corporate events and take bookings.
 
-Built with: HTML, CSS, JavaScript
+![Preview](screenshot.png)
 
-Features:
+## ✨ Features
+- Event Gallery with photos
 - Services section - Weddings, Birthdays, Corporate Events
-- Gallery of past events
 - Booking / Contact form
-- Responsive design for phone and desktop
+- Testimonials
+- Fully responsive - works on phone & desktop
 
-Live Demo: https://okigbochukwu49-stack.github.io/golden-touch-events/
+## 🛠️ Built With
+- HTML
+- CSS
+- JavaScript
+
+## 🔗 Live Demo
+👉 https://okigbochukwu49-stack.github.io/Golden-Touch-Events/
+
+## 👨‍💻 Developer
+**Okigbo Jude Chukwuemeka**
+Frontend Developer | Warri, Nigeria
+📧 okigbochukwu49@gmail.com
