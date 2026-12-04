@@ -17,7 +17,7 @@ A beautiful, elegant website for an event planning business to showcase weddings
 - JavaScript
 
 ## 🔗 Live Demo
-👉 https://okigbochukwu49-stack.github.io/Golden-Touch-Events/
+👉 https://okigbochukwu49-stack.github.io/golden-touch-events/
 
 ## 👨‍💻 Developer
 **Okigbo Jude Chukwuemeka**
