@@ -1,5 +1,8 @@
 # ✨ Golden Touch Events - Event Planning Website
 
+## 🔗 Live Demo
+👉 https://okigbochukwu49-stack.github.io/golden-touch-events/
+
 A beautiful, elegant website for an event planning business to showcase weddings, birthdays, corporate events and take bookings.
 
 ![Preview](screenshot.png)
@@ -15,9 +18,6 @@ A beautiful, elegant website for an event planning business to showcase weddings
 - HTML
 - CSS
 - JavaScript
-
-## 🔗 Live Demo
-👉 https://okigbochukwu49-stack.github.io/golden-touch-events/
 
 ## 👨‍💻 Developer
 **Okigbo Jude Chukwuemeka**
